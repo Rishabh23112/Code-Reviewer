@@ -1,0 +1,7 @@
+{
+    "code_snippet": "def foo():\n    return 42",
+    "review_comments": [
+      "Consider adding a docstring.",
+      "Magic number 42 could use a named constant."
+    ]
+  }
